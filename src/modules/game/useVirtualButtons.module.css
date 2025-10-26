@@ -1,0 +1,49 @@
+.virtualPad {
+  display: grid;
+  grid-template-columns: repeat(3, 64px);
+  grid-template-rows: repeat(3, 64px);
+  justify-content: center;
+  gap: 12px;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.button {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  color: #f5f7fa;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.up {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.down {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+.left {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.right {
+  grid-column: 3;
+  grid-row: 2;
+}

@@ -1,0 +1,49 @@
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section {
+  background: rgba(16, 25, 36, 0.88);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.label {
+  display: block;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 8px;
+}
+
+.select {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(12, 19, 27, 0.96);
+  color: #ffffff;
+  font-size: 16px;
+  outline: none;
+}
+
+.select:focus {
+  border-color: rgba(56, 239, 125, 0.6);
+  box-shadow: 0 0 0 4px rgba(56, 239, 125, 0.15);
+}
+
+.toggleLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.toggleLabel input {
+  width: 18px;
+  height: 18px;
+  accent-color: #38ef7d;
+}

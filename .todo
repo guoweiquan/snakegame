@@ -1,0 +1,1 @@
+{"items":[{"content":"修复 ESLint 依赖缺失导致失败","status":"done"},{"content":"调整 ESLint 配置兼容 Vite 文件","status":"done"}] }
